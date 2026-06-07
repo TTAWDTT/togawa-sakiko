@@ -1,0 +1,44 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.token
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+
+# Node / package manager caches
+node_modules/
+.npm/
+.pnpm-store/
+
+# Local agent/editor state
+/.codex/
+/.agents/
+/.claude/
+/.idea/
+/.vscode/
+
+# Generated logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+Thumbs.db
+.DS_Store
+
+# Build/test artifacts
+.coverage
+coverage/
+htmlcov/
+build/
+dist/

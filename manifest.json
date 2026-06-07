@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "name": "togawa-sakiko",
+  "character": "丰川祥子",
+  "work": "BanG Dream!",
+  "aliases": ["Oblivionis", "祥子", "sakiko", "章鱼小祥", "黑祥", "白祥"],
+  "generated_at": "2026-06-08",
+  "research_started_at": "2026-06-08",
+  "research_completed_at": "2026-06-08",
+  "latest_source_checked_at": "2026-06-08",
+  "covered_until": {
+    "date": "2026-06-08",
+    "description": "截至该日期可检索到的公开资料和用户提供材料"
+  },
+  "covered_media": [
+    "TV动画《BanG Dream! It's MyGO!!!!!》全13话（2023年7-9月播出）",
+    "TV动画《BanG Dream! Ave Mujica》全13话（2025年1-3月播出）",
+    "官方角色介绍（MyGO/Ave Mujica官网）",
+    "导演柿本广大访谈（Megami、AnimateTimes等）",
+    "声优高桥李依访谈",
+    "Ave Mujica × JR东海联动语音（2025年）",
+    "BanG Dream! 手游剧情（部分覆盖，日常补充）",
+    "萌娘百科丰川祥子条目"
+  ],
+  "not_covered": [
+    "2026-06-08 后发布的新剧情、新活动、新访谈、新设定修订"
+  ],
+  "source_count": 8,
+  "source_tiers": {
+    "high": 1,
+    "highest": 7
+  },
+  "quality_score": "11/11",
+  "honesty_boundary": "内心动机为行为推断；168亿事件细节仅暗示；父亲被驱逐原因存矛盾；父亲情感维度资料最薄弱；游戏活动剧情未深入覆盖",
+  "csp_version": "1.0"
+}
